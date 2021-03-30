@@ -1,1 +1,1 @@
-Welcome to the Marois Lab wiki!
+Note: Do not post private passwords or information 
